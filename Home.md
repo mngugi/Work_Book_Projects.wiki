@@ -354,7 +354,6 @@ RFM The system assigns each customer numerical scores based on these factors to 
 **New High- Value Customers:** These are customers with high monetary value but low on frequency and recency.
 **Lapsed Customers:** Customers who ahve not purchased in a long time.
 
----
 
 ### Implementation and Solution 
 
@@ -626,20 +625,6 @@ fig_segment_scores.show()
 
 
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 **References and Resources:**
